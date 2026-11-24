@@ -9,7 +9,7 @@
 
 Cape Town, South Africa
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-A51030?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A51030?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
 
 </div>
 
