@@ -1,6 +1,17 @@
 <div align="center">
   <img src="./assets/branding/logo-horizontal-light.jpg.jpg" alt="Colleen Thomas | Senior Scrum Master & Coach" width="65%">
 </div>
+<div align="center">
+
+### Senior Scrum Master | Agile Coach | Technical Project & Delivery Manager
+
+**People. Process. Technology. Delivery.**
+
+Cape Town, South Africa
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-A51030?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+
+</div>
 
 ---
 
