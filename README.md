@@ -1,5 +1,7 @@
 <div align="center">
 <img src="./assets/branding/profile-header.svg?v=2" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
+</div>
+
 <div align="center">
 
 ### Senior Scrum Master | Agile Coach | Technical Project & Delivery Manager
