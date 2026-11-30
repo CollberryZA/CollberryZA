@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/branding/portfolio-footer.svg?v=3" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
+<img src="./assets/branding/profile-header.svg" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
 </div>
 <div align="center">
 
@@ -208,7 +208,7 @@ I welcome professional conversations, collaboration and opportunities relating t
 <!-- PORTFOLIO-MATCHED DARK CHARCOAL FOOTER (NO MENU OPTIONS) -->
 <div align="center">
 
-<img src="./assets/branding/portfolio-footer.svg" alt="Colleen Thomas | Senior Scrum Master & Coach — Connecting people, processes and technology to deliver value." width="100%">
+<img src="./assets/branding/portfolio-footer.svg?v=3" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
 
 <br/>
 
