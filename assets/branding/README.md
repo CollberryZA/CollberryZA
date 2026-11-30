@@ -1,7 +1,3 @@
-<div align="center">
-<img src="./profile-header.svg?v=2" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
-</div>
-
 # Personal Brand Assets
 
 Branding reference for Colleen Thomas’s professional GitHub profile and personal portfolio repositories.
