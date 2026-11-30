@@ -9,34 +9,26 @@
 
 Cape Town, South Africa
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A51030?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CB3576?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+[![Portfolio](https://img.shields.io/badge/Portfolio-36383E?style=for-the-badge&logo=googlechrome&logoColor=30D5C8)](https://colleen-thomas.digiberry.io/)
 
 </div>
 
 ---
 
-## About Me
+## ◆ About Me
 
-I am an Agile delivery and technical project management professional
-with experience supporting software development teams, facilitating
-Agile transformation, coordinating technical initiatives and driving
-continuous improvement.
+I am an **Agile delivery and technical project management professional** with experience supporting software development teams, facilitating Agile transformation, coordinating technical initiatives and driving continuous improvement.
 
-I bridge the gap between business objectives, product requirements
-and technical execution, helping teams navigate complexity and
-deliver meaningful business value.
+I bridge the gap between **business objectives, product requirements and technical execution**, helping teams navigate complexity and deliver meaningful business value.
 
-My approach combines servant leadership, structured delivery
-management, stakeholder collaboration and an understanding of
-the software development lifecycle.
+My approach combines **servant leadership**, structured delivery management, stakeholder collaboration and an understanding of the software development lifecycle.
 
-I believe effective leadership is about enabling people,
-creating clarity, removing obstacles and establishing an
-environment in which teams can succeed.
+I believe effective leadership is about **enabling people, creating clarity, removing obstacles** and establishing an environment in which teams can succeed.
 
 ---
 
-## Core Competencies
+## ◆ Core Competencies
 
 | Agile Leadership | Technical & Project Delivery |
 |---|---|
@@ -53,12 +45,11 @@ environment in which teams can succeed.
 
 ---
 
-## Professional Experience
+## ◆ Professional Experience
 
 ### Agile Coaching & Software Delivery
 
-Experience supporting software engineering teams and
-facilitating structured Agile delivery.
+Experience supporting software engineering teams and facilitating structured Agile delivery.
 
 Key areas of responsibility include:
 
@@ -66,17 +57,13 @@ Key areas of responsibility include:
 - Coaching teams in Agile principles and practices.
 - Supporting backlog refinement and sprint readiness.
 - Identifying and managing delivery impediments.
-- Facilitating collaboration between engineering teams,
-  product stakeholders and leadership.
-- Supporting sprint reviews, retrospectives and
-  continuous improvement initiatives.
-- Promoting accountability, transparency and sustainable
-  delivery practices.
+- Facilitating collaboration between engineering teams, product stakeholders and leadership.
+- Supporting sprint reviews, retrospectives and continuous improvement initiatives.
+- Promoting accountability, transparency and sustainable delivery practices.
 
 ### Technical Project Management
 
-Experience coordinating technical initiatives and software
-delivery activities across business and engineering teams.
+Experience coordinating technical initiatives and software delivery activities across business and engineering teams.
 
 Key areas of experience include:
 
@@ -91,20 +78,20 @@ Key areas of experience include:
 
 ---
 
-## Tools & Technologies
+## ◆ Tools & Technologies
 
 ### Agile & Delivery Management
 
-![Jira](https://img.shields.io/badge/Jira-333333?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-333333?style=flat-square&logo=confluence&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-333333?style=flat-square&logo=miro&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-36383E?style=for-the-badge&logo=jira&logoColor=30D5C8)
+![Confluence](https://img.shields.io/badge/Confluence-36383E?style=for-the-badge&logo=confluence&logoColor=30D5C8)
+![Miro](https://img.shields.io/badge/Miro-36383E?style=for-the-badge&logo=miro&logoColor=30D5C8)
 
 ### Version Control & Technical Delivery
 
-![GitHub](https://img.shields.io/badge/GitHub-A51030?style=flat-square&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-A51030?style=flat-square&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-A51030?style=flat-square&logo=git&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-A51030?style=flat-square&logo=markdown&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-36383E?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-36383E?style=for-the-badge&logo=gitlab&logoColor=CB3576)
+![Git](https://img.shields.io/badge/Git-36383E?style=for-the-badge&logo=git&logoColor=CB3576)
+![Markdown](https://img.shields.io/badge/Markdown-36383E?style=for-the-badge&logo=markdown&logoColor=30D5C8)
 
 ### Technical Knowledge & Professional Development
 
@@ -120,16 +107,13 @@ Key areas of experience include:
 
 ---
 
-## Professional Portfolio
+## ◆ Professional Portfolio
 
-My portfolio demonstrates practical approaches to Agile
-leadership, technical project management, software delivery
-and continuous improvement.
+My portfolio demonstrates practical approaches to Agile leadership, technical project management, software delivery and continuous improvement.
 
 ### Agile Delivery Toolkit
 
-A collection of reusable professional frameworks and
-delivery management resources.
+A collection of reusable professional frameworks and delivery management resources.
 
 Planned resources include:
 
@@ -144,8 +128,7 @@ Planned resources include:
 
 ### Agile Delivery Case Studies
 
-Selected case studies demonstrating practical approaches
-to software delivery challenges.
+Selected case studies demonstrating practical approaches to software delivery challenges.
 
 Focus areas include:
 
@@ -159,20 +142,15 @@ Focus areas include:
 
 ### Personal Professional Portfolio
 
-A central collection of professional experience,
-career achievements, selected project work and
-continuous professional development.
+A central collection of professional experience, career achievements, selected project work and continuous professional development.
 
-Selected repositories and case studies are currently
-being prepared for publication.
+Selected repositories and case studies are currently being prepared for publication.
 
 ---
 
-## Professional Development
+## ◆ Professional Development
 
-I am committed to continuous learning and strengthening
-my understanding of software engineering, Agile leadership
-and modern technical delivery practices.
+I am committed to continuous learning and strengthening my understanding of software engineering, Agile leadership and modern technical delivery practices.
 
 Current development areas include:
 
@@ -187,7 +165,7 @@ Current development areas include:
 
 ---
 
-## My Delivery Philosophy
+## ◆ My Delivery Philosophy
 
 > Effective delivery is not simply about completing work.
 > It is about creating clarity, enabling collaboration,
@@ -204,7 +182,7 @@ Current development areas include:
 
 ---
 
-## Professional Interests
+## ◆ Professional Interests
 
 - Agile transformation and team development
 - Technical project and delivery management
@@ -216,20 +194,24 @@ Current development areas include:
 
 ---
 
-## Connect With Me
+## ◆ Connect With Me
 
-I welcome professional conversations, collaboration
-and opportunities relating to Agile leadership,
-technical project management and software delivery.
+I welcome professional conversations, collaboration and opportunities relating to Agile leadership, technical project management and software delivery.
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-A51030?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-CB3576?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/colleenpthomas)
+[![View Portfolio](https://img.shields.io/badge/View_Portfolio-36383E?style=for-the-badge&logo=googlechrome&logoColor=30D5C8)](https://colleen-thomas.digiberry.io/)
+
+**Email:** [colleen@digiberry.io](mailto:colleen@digiberry.io)
 
 ---
 
+<!-- PORTFOLIO-MATCHED DARK CHARCOAL FOOTER (NO MENU OPTIONS) -->
 <div align="center">
 
-<img src="./assets/branding/logo-horizontal-dark.jpg.jpg" alt="Colleen Thomas | Senior Scrum Master & Coach" width="50%">
+<img src="./assets/branding/portfolio-footer.svg" alt="Colleen Thomas | Senior Scrum Master & Coach — Connecting people, processes and technology to deliver value." width="100%">
 
-<p><strong>Connecting people, processes and technology to deliver value.</strong></p>
+<br/>
+
+<sub>© 2026 Colleen Thomas. All rights reserved.</sub>
 
 </div>
