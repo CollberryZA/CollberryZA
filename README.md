@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/branding/profile-header.svg?v=2" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
+<img src="./assets/branding/portfolio-footer.svg?v=3" alt="Colleen Thomas — Senior Scrum Master and Coach" width="100%">
 </div>
 <div align="center">
 
